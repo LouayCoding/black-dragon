@@ -38,7 +38,7 @@ export function FAQSection() {
     },
     {
       question: 'Wat kost een lidmaatschap?',
-      answer: 'Onze abonnementen beginnen vanaf €32,50/maand. Bekijk de tarieven pagina voor een volledig overzicht van alle opties.',
+      answer: 'Onze abonnementen beginnen vanaf €35/maand. Bekijk de tarieven pagina voor een volledig overzicht van alle opties.',
     },
     {
       question: 'Kan ik eerst een proefles doen?',

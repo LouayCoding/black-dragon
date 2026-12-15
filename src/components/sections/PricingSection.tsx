@@ -10,7 +10,7 @@ export function PricingSection() {
   const plans = [
     {
       name: 'Basis',
-      price: '32,50',
+      price: '35',
       period: '/maand',
       description: '1x per week trainen',
       image: '/pricing/basis.jpg',
@@ -37,7 +37,7 @@ export function PricingSection() {
     },
     {
       name: 'Intensief',
-      price: '45',
+      price: '47,50',
       period: '/maand',
       description: '3x per week trainen',
       image: '/pricing/intensief.jpg',
